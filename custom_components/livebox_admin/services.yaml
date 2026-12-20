@@ -1,0 +1,114 @@
+read:
+  name: Consulter la Livebox
+  fields:
+    operation:
+      required: true
+      selector:
+        select:
+          options:
+            - wifi
+            - guest_wifi
+            - wifi_status
+            - dhcp
+            - dhcp_pools
+            - dhcp_reservations
+            - dhcp_guest
+            - dhcpv6
+            - ipv6_prefixes
+            - ipv6_leases
+            - dhcp_logs
+            - dyndns
+            - dyndns_status
+            - dyndns_providers
+            - devices
+            - firewall_ipv4
+            - firewall_ipv6
+            - ping
+            - dmz
+            - port_forwarding
+            - protocol_forwarding
+            - ipv6_pinhole
+            - firewall_rules
+            - routes
+            - orange_led
+            - white_led
+            - screen
+            - system
+            - memory
+            - wan
+            - ipv6
+            - backup
+            - upnp
+            - interfaces
+            - traffic
+            - guest_status
+            - wifi_schedule
+            - reboot_history
+            - voice
+            - contacts
+            - dect
+            - uplink
+            - dns_servers
+            - lan_ipv4
+            - wifi_stations
+change:
+  name: Préparer une modification Livebox
+  fields:
+    operation:
+      required: true
+      selector:
+        select:
+          options:
+            - wifi
+            - device_name
+            - dns_name
+            - dhcp_reserve
+            - dhcp_remove
+            - dyndns_enable
+            - dyndns_add
+            - dyndns_remove
+            - orange_led
+            - white_led
+            - screen
+            - route_add
+            - route_remove
+            - firewall_ipv4
+            - firewall_ipv6
+            - port_forwarding
+            - ipv6_pinhole
+            - firewall_rule
+            - backup
+            - guest_enable
+            - dhcp_setup
+            - ping
+            - dmz_add
+            - dmz_remove
+            - port_remove
+            - protocol_forwarding
+            - protocol_remove
+            - pinhole_remove
+            - firewall_remove
+            - firewall_commit
+            - wake
+            - device_schedule
+            - device_override
+            - contact_add
+            - contact_edit
+            - contact_remove
+            - backup_auto
+            - wifi_schedule_set
+    parameters:
+      required: true
+      selector:
+        object:
+    apply:
+      default: false
+      selector:
+        boolean:
+    confirmation:
+      selector:
+        text:
+    preview_token:
+      selector:
+        text:
+
