@@ -1,3 +1,8 @@
+# 0.4.2
+
+- Rétablissement des visuels de marque dans Home Assistant et le Marketplace.
+- Restored product brand images in Home Assistant and the Marketplace.
+
 # 0.4.1
 
 - Panneau d'administration et opérations localement confirmées.
