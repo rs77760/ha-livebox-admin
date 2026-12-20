@@ -1,16 +1,23 @@
 {
   "domain": "livebox_admin",
   "name": "Livebox Administration",
-  "version": "0.4.1",
+  "categories": [
+    "computers_network.routers_network"
+  ],
+  "codeowners": [
+    "@rs77760"
+  ],
   "config_flow": true,
-  "dependencies": ["livebox", "panel_custom"],
+  "connectivity": [
+    "network"
+  ],
+  "dependencies": [
+    "livebox",
+    "panel_custom"
+  ],
+  "documentation": "https://github.com/rs77760/ha-livebox-admin",
   "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/rs77760/ha-livebox-admin/issues",
   "requirements": [],
-  "codeowners": []
+  "version": "0.4.1"
 }
-
-
-
-
-
-

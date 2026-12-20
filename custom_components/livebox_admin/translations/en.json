@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Livebox Administration",
+        "description": "Select the previously configured Livebox. Initial validation only reads the Wi-Fi interfaces.",
+        "data": {
+          "source": "Livebox"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot read the Livebox configuration."
+    },
+    "abort": {
+      "no_livebox": "Set up the Orange Livebox integration first.",
+      "already_configured": "Livebox Administration is already configured."
+    }
+  }
+}
